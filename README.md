@@ -60,6 +60,7 @@
 - **[Timekettle WT2 Edge](https://www.timekettle.co/)** - $349 - AI-powered translation earbuds
 - **[Vasco V4](https://vasco-translator.com/)** - $299 - Handheld translator with photo translation
 - **[ili Wearable Translator](https://iamili.com/)** - $199 - Offline wearable translator
+- **[Yibobo 4G AI Pocket Translator](https://en.ptalkai.com/products/yibobo-4g-ai-translator)** - Standalone 4G/Wi-Fi handheld AI voice translator with real-time multilingual conversation and voice assistant capabilities
 
 ### AI Cameras
 
